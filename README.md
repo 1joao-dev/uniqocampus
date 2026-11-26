@@ -1,10 +1,10 @@
-# 🎓 UniQ Campus
+# 🎓 UniQo
 
 > Plataforma web desenvolvida para oferecer uma experiência moderna, intuitiva e responsiva para estudantes e usuários do ambiente acadêmico.
 
 ## 📌 Sobre o projeto
 
-O **UniQ Campus** é uma aplicação web desenvolvida com foco em experiência do usuário, organização de informações acadêmicas e navegação simples e eficiente.
+O **UniQo** é uma aplicação web desenvolvida com foco em experiência do usuário, organização de informações acadêmicas e navegação simples e eficiente.
 
 O projeto utiliza uma arquitetura moderna de Front-end, com componentes reutilizáveis e uma interface adaptada para diferentes tamanhos de tela.
 
@@ -142,4 +142,4 @@ Este projeto é destinado para fins de desenvolvimento e demonstração.
 
 ---
 
-**UniQ Campus** — tecnologia aplicada à experiência acadêmica. 🎓
+**UniQo** — tecnologia aplicada à experiência acadêmica. 🎓

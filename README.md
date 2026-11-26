@@ -65,7 +65,7 @@ Antes de começar, tenha instalado:
 Clone o repositório:
 
 ```bash
-git clone https://github.com/joaosystemss/uniqocampus.git
+git clone https://github.com/1joao-dev/uniqocampus.git
 ```
 
 Entre no diretório:
